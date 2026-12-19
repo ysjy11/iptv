@@ -2,77 +2,100 @@
 # 支持设置UA：https://xxx.com/subscribe.m3u UA="xxx"
 # This is a list of subscription sources, with one subscription address per line
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
-https://github.com/akiralereal/iptv/blob/main/IPTV.m3u
-https://github.com/skddyj/iptv/blob/main/IPTV.m3u
-https://github.com/YueChan/Live/blob/main/GNTV.m3u
-https://github.com/YueChan/Live/blob/main/IPTV.m3u
-https://live.yang-1989.eu.org/Live.m3u
-https://live.yang-1989.eu.org/Live.m3u
-https://live.fanmingming.cn/m3u8
-https://live.fanmingming.cn/tv/m3u/demo.m3u
-https://github.com/qwerttvv/Beijing-IPTV/releases/download/iptv/IPTV-Unicom.m3u
-https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live_platforms.m3u
-https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt
-https://raw.githubusercontent.com/doubletree6/tvbox-iptv-subscription/main/cn_all_tvbox_multi.txt
-https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u
-#海外
-#https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/categories/overseas.m3u
-#港澳台
-https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/categories/hkmotw.m3u,
-#广播
-https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/categories/radio.m3u
-#体育
-https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/categories/tiyu.m3u
-#卫视
-https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/categories/weishi.m3u
-#cctv
-https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/categories/cctv.m3u
-#综合
-https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/catalog.m3u
-#综合2
-https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/favorites.txt
-#综合未分组
-https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/list.txt
-#综合含国外
-https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/index.m3u
-#综合ipv4
-https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u
-#综合ipv6
-https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u
-#综合
-https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
-#卫视+港澳台
-https://raw.githubusercontent.com/yy-niuma/live-tv/main/output/hk_merged.m3u
-#综合分类全
-https://raw.githubusercontent.com/yy-niuma/live-tv/main/output/all_merged.m3u
-#央视卫视数字
-http://kakaxi.indevs.in/ipv4.txt
-http://kakaxi.indevs.in/iptv.txt
-#央视卫视港澳台
-https://iptv-zb-zy.pages.dev/output/ipv4/result.m3u
-#综合@有广告
-https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.txt
-# M3U 格式直播源（已带台标和EPG）
-https://live.zbds.top/tv/iptv4.txt
-https://live.zbds.top/tv/iptv4.m3u
-https://live.zbds.top/tv/iptv6.m3u
-https://live.zhi35.com/epg.xml.gz
-https://github.com/YueChan/Live/blob/main/CUTV.txt
-https://github.com/YueChan/Live/blob/main/Hunan.txt
-https://github.com/YueChan/Live/blob/main/XPTV.json
-https://qwerttvv.github.io/Beijing-IPTV/IPTV-Unicom.m3u
-https://cdn.jsdelivr.net/gh/qwerttvv/Beijing-IPTV@master/IPTV-Unicom.m3u
-https://gcore.jsdelivr.net/gh/qwerttvv/Beijing-IPTV@master/IPTV-Unicom.m3u
-https://fastly.jsdelivr.net/gh/qwerttvv/Beijing-IPTV@master/IPTV-Unicom.m3u
-https://v4.gh-proxy.org/https://raw.githubusercontent.com/qwerttvv/Beijing-IPTV/master/IPTV-Unicom.m3u
+
+https://chinaiptv.pages.dev/Unicast/chongqing/unicom.txt 重庆联通单播 #可用
+https://zb.7778.uk/starlink.m3u
+https://urlzf.zone.id/iptv-api/output/user_result.m3u    综合比较全，每日更新
+http://8.138.7.223/so/uploads/jk/lmds.txt
+http://118.89.172.248:8025/jar/zb.php
+https://gh-proxy.com/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u 稳定央视卫视
+http://192.168.50.250:1905/interface.m3u
+https://live.zbds.top/tv/iptv4.m3u  #每日更新
+https://live.zbds.top/tv/iptv4.txt  #每日更新
+https://live.zbds.top/tv/iptv6.m3u  #每日更新
+https://kakaxi.indevs.in/iptv.txt    #央视卫视数字
+https://kakaxi.indevs.in/ipv4.txt    #港台2小时一更新
+https://kakaxi.indevs.in/ipv6.m3u    #每两小时。
+https://kakaxi.indevs.in/iptv.txt    #4小时一更
+
+
+
+https://raw.githubusercontent.com/judy-gotv/iptv/main/ofiii.m3u #ofiii 港台
+https://raw.githubusercontent.com/judy-gotv/iptv/main/4gtv.m3u #4gtv 港台
+https://raw.githubusercontent.com/judy-gotv/iptv/main/litv.m3u #litv 港台
+https://raw.githubusercontent.com/judy-gotv/iptv/main/MytvSuper-Ts.m3u 港台
+
+
+
+
+ 
+https://live.776512.xyz/   #央视+卫视+港台，每日更新但无法播放待进一步验证
+https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E9%87%8D%E5%BA%86%E8%81%94%E9%80%9A%E5%8D%95%E6%92%AD.m3u  可用
+https://raw.giteeusercontent.com/kent110/tv/raw/master/%E4%B8%8A%E6%B5%B7%E7%94%B5%E4%BF%A1.txt
 https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u
-#每天4点更新
+
+https://cdn.qd.je/live.m3u
+
 https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.txt
+
+https://raw.githubusercontent.com/doubletree6/tvbox-iptv-subscription/main/cn_all_tvbox_multi.txt
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
+
+https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/categories/radio.m3u
+https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/favorites.txt
+https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/index.m3u
+https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/list.txt
+https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/catalog.m3u #综合
+https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/categories/cctv.m3u #cctv
+https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/categories/hkmotw.m3u #港澳台
+#https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/categories/tiyu.m3u #体育
+https://raw.githubusercontent.com/pq0000/iptv-auto/main/output/categories/weishi.m3u #卫视
+
+
+https://raw.githubusercontent.com/yy-niuma/live-tv/main/output/hk_merged.m3u
+https://gh-proxy.org/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u #央视+卫视
+https://iptv-zb-zy.pages.dev/output/ipv4/result.m3u
+
+https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt
+https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all.m3u8 央视+卫视,每日更新
+https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_cctv.m3u8 央视，每日更新
+https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_pay_status.m3u8 付费，每日更新
+https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_province_status.m3u8 卫视，每日更新
 https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u
-https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/others.txt
-https://gh-proxy.org/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+https://raw.githubusercontent.com/yy-niuma/live-tv/main/output/all_merged.m3u
 https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u
-https://github.com/xisohi/CHINA-IPTV/blob/main/Unicast/anhui/unicom.txt
+https://v4.gh-proxy.org/https://raw.githubusercontent.com/qwerttvv/Beijing-IPTV/master/IPTV-Unicom.m3u
+
+https://raw.githubusercontent.com/YueChan/Live/main/CUTV.txt
+https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u #港台国际地方
+https://raw.githubusercontent.com/YueChan/Live/main/Hunan.txt
+https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
+
+https://live.zbds.top/tv/iptv4.m3u
+https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u
+https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.txt #综合@有广告
+https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u
+
+中国之声,https://ngcdn001.cnr.cn/live/zgzs/index.m3u8
+北京交通广播,http://satellitepull.cnr.cn/live/wx32jscjgb/playlist.m3u8
+音乐之声,http://live.xmcdn.com/live/1205/64.m3u8
+
+https://raw.giteeusercontent.com/kent110/tv/raw/master/%E4%B8%8A%E6%B5%B7%E7%94%B5%E4%BF%A1.txt  上海电信169
+https://raw.githubusercontent.com/super-xia/cqcu-epg/main/cqcu-epg.m3u #重庆联通iptv154
+https://raw.githubusercontent.com/fx0719/iptv/main/unicom.m3u #重庆联通iptv210
+https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/chongqing/unicom.txt  #重庆联通iptv280
+
+
+
+#https://live.fanmingming.cn/m3u8
+#https://live.fanmingming.cn/tv/m3u/demo.m3u
+
+[WHITELIST]
+# 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
+# This is the whitelist for subscription sources. Subscription sources in the whitelist will not participate in speed testing and will always be retained at the front of the results.
+
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
 # This is the whitelist for subscription sources. Subscription sources in the whitelist will not participate in speed testing and will always be retained at the front of the results.
